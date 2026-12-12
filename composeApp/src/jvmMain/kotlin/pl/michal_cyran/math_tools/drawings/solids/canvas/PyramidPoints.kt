@@ -109,10 +109,10 @@ fun getSidesOfPyramid(sidesCount: Int, pyramidHeight: Int): List<Edge> {
     val factor = pyramidHeight.coerceIn(1, 10) / 5f
 
     val edges = when (sidesCount) {
-        3 -> Prism3Sides.edges(Prism3Sides.BASE_HEIGHT * factor)
-        5 -> Prism5Sides.edges(Prism5Sides.BASE_HEIGHT * factor)
-        6 -> Prism6Sides.edges(Prism6Sides.BASE_HEIGHT * factor)
-        else -> Prism4Sides.edges(Prism4Sides.BASE_HEIGHT * factor)
+        3 -> Pyramid3Sides.edges(Prism3Sides.BASE_HEIGHT * factor)
+        5 -> Pyramid5Sides.edges(Prism5Sides.BASE_HEIGHT * factor)
+        6 -> Pyramid6Sides.edges(Prism6Sides.BASE_HEIGHT * factor)
+        else -> Pyramid4Sides.edges(Prism4Sides.BASE_HEIGHT * factor)
     }
     return keepInsideCanvas(edges)
 }
