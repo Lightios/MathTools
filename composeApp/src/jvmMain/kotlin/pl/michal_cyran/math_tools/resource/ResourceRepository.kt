@@ -46,7 +46,6 @@ class ResourceRepository {
 
     fun getAll(): List<ResourceEntry> = entries
 
-    /** Blocking – call from a background dispatcher. */
     suspend fun loadImage(
         entry: ResourceEntry,
         dispatcher: CoroutineDispatcher = Dispatchers.IO
